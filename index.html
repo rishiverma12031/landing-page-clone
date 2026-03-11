@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Clone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="header__link" href="#hero">BrandName</a>
+        <nav>
+            <ul class="nav">
+                <li>
+                    <a class="nav__link" href="#features">Features</a>
+                </li>
+                <li>
+                    <a class="nav__link" href="#pricing">Pricing</a>
+                </li>
+                <li>
+                    <a class="nav__link" href="#testimonials">Testimonials</a>
+                </li>
+                <li>
+                    <a class="nav__link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main">
+        <section id="hero" class="section hero">
+            <h1>Build better products, faster.</h1>
+            <h2>A simple platform to plan, track, and ship your work without chaos.</h2>
+            <button class="button button--primary">Get Started</button>
+            <button class="button button--link">
+                <a class="hero__link" href="#features">View Features</a>
+            </button>
+        </section>
+        <section id="features" class="section">
+            <h2>Everything you need to stay productive</h2>
+            <h3>Designed to support focused work, collaboration, and clarity at every stage.</h3>
+            <section class="cardContainer">
+                <article class="card featureCard">
+                    <h4>Task Management</h4>
+                    <p>Organize tasks with clear priorities and deadlines so nothing falls through the cracks.</p>
+                </article>
+                <article class="card featureCard">
+                    <h4>Team Collaboration</h4>
+                    <p>Share updates, assign work, and keep everyone aligned in one place.</p>
+                </article>
+                <article class="card featureCard">
+                    <h4>Progress Tracking</h4>
+                    <p>Visualize progress and spot bottlenecks before they slow you down.</p>
+                </article>
+            </section>
+        </section>
+        <section id="testimonials" class="section testimonial">
+            <h2>Trusted by teams worldwide</h2>
+            <section class="cardContainer">
+                <article class="card testimonialCard">
+                    <p class="testimonialCard__quote">This tool completely changed how our team works. Everything feels clearer.</p>
+                    <p class="testimonialCard__name">Alex Morgan</p>
+                    <p class="testimonialCard__role">Product Manager</p>
+                </article>
+                <article class="card testimonialCard">
+                    <p class="testimonialCard__quote">Clean interface, thoughtful features, and no unnecessary complexity.</p>
+                    <p class="testimonialCard__name">Jamie Lee</p>
+                    <p class="testimonialCard__role">Frontend Developer</p>
+                </article>
+            </section>
+        </section>
+        <section id="pricing" class="section">
+            <h2>Simple, transparent pricing</h2>
+            <section class="cardContainer">
+                <article class="card pricingCard">
+                    <p class="pricingCard__name">Starter</p>
+                    <p>$9 / month</p>
+                    <ul class="pricingCard__features">
+                        <li class="pricingCard__feature">Basic task management</li>
+                        <li class="pricingCard__feature">Email support</li>
+                        <li class="pricingCard__feature">Up to 3 projects</li>
+                    </ul>
+                    <button class="button button--secondary">Choose Starter</button>
+                </article>
+                <article class="card pricingCard pricingCard--primary">
+                    <p class="pricingCard__name">Pro</p>
+                    <p>$19 / month</p>
+                    <ul class="pricingCard__features">
+                        <li class="pricingCard__feature">Everything in Starter</li>
+                        <li class="pricingCard__feature">Unlimited projects</li>
+                        <li class="pricingCard__feature">Priority support</li>
+                    </ul>
+                    <button class="button button--primary">Choose Pro</button>
+                </article>
+            </section>
+        </section>
+        <section class="section cta">
+            <h2>Ready to get started?</h2>
+            <h3>Join thousands of teams already working smarter.</h3>
+            <button class="button button--primary">Start Your Free Trial</button>
+        </section>
+        <section id="contact" class="section">
+            <h2>Get in touch</h2>
+            <p>Have questions or want to learn more? Send us a message and we’ll get back to you.</p>
+            <form class="form" method="post">
+                <label for="name">Name</label>
+                <input class="form__element" id="name" name="name" type="text" placeholder="e.g. John" required/>
+                <label for="email">E-mail</label>
+                <input class="form__element" id="email" name="email" type="email" placeholder="e.g john25@hotmail.com" required/>
+                <label for="message">Message</label>
+                <textarea class="form__element" id="message" name="message" rows="4" placeholder="Type your message here"></textarea>
+                <button class="button button--primary" type="submit">Submit</button>
+            </form>
+            <p><strong>E-mail:</strong> hello@brandname.com</p>
+            <p><strong>Location:</strong> Remote, worldwide</p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>© 2026 BrandName. All rights reserved.</p>
+        <ul class="footer__links">
+            <li>
+                <a class="footer__link" href="">Privacy Policy</a>
+            </li>
+            <li>
+                <a class="footer__link" href="">Terms of Service</a>
+            </li>
+            <li>
+                <a class="footer__link" href="#contact">Contact</a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>
